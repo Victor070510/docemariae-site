@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DOCE MARIAE - Confeitaria</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="topbar central-logo">
+  <div class="logo-center-box">
+    <img src="logo.jpg" alt="Logo DOCE MARIAE" class="logo-img-big" />
+
+    <div class="logo-text-center">
+      <span class="logo-subtitle">Confeitaria</span>
+      <h1 class="logo-title">DOCE MARIAE</h1>
+      <span class="logo-by">BY: POLLY REIS</span>
+    </div>
+  </div>
+
+  <nav class="nav-links">
+    <a href="#sobre">Sobre</a>
+    <a href="#cardapio">Bolos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <h2>Bolos artesanais para momentos inesquecíveis.</h2>
+        <p>
+          A DOCE MARIAE prepara bolos personalizados com carinho, sabor de
+          casa e aquele toque especial da confeiteira <strong>Polly Reis</strong>.
+        </p>
+        <div class="hero-buttons">
+          <a href="#cardapio" class="btn btn-primary">Ver cardápio</a>
+          <button class="btn btn-outline" onclick="enviarWhatsProduto('atendimento geral')">
+            Falar no WhatsApp
+          </button>
+        </div>
+      </div>
+      <div class="hero-card">
+        <p class="hero-tag">Encomendas sob medida</p>
+        <p>Casamentos, aniversários, chás, eventos corporativos e mais.</p>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section">
+      <h2 class="section-title">Sobre a confeiteira</h2>
+      <div class="sobre-content">
+        <p>
+          Polly Reis é a mente e o coração por trás da <strong>DOCE MARIAE</strong>.
+          Especializada em bolos decorados e recheios clássicos, ela une
+          delicadeza, técnica e amor em cada camada. Aqui, cada bolo é pensado
+          para combinar com o estilo do seu evento.
+        </p>
+      </div>
+    </section>
+
+
+
+<!-- CARDÁPIO / GALERIA DE BOLOS -->
+<section id="cardapio" class="section section-alt">
+  <h2 class="section-title">Bolos & Sabores</h2>
+  <p class="section-subtitle">
+    Alguns exemplos de bolos que a DOCE MARIAE prepara para o seu evento.
+  </p>
+
+  <div class="carousel-container-bolos">
+    <!-- seta esquerda -->
+    <button class="carousel-btn-bolos left" onclick="scrollBolos(-1)">&#10094;</button>
+
+    <!-- trilho do carrossel -->
+    <div id="bolos-carousel">
+
+      <!-- BOLO 1 -->
+      <article class="bolo-card">
+        <div class="bolo-img-placeholder">
+          <span>Imagem do bolo</span>
+        </div>
+
+        <h3>Naked Cake Frutas Vermelhas</h3>
+        <p class="bolo-desc">
+          Massa de baunilha, recheio de creme leve e frutas vermelhas frescas.
+        </p>
+
+        <div class="bolo-opcoes">
+          <label>Tamanho (aro):</label>
+          <select class="select-aro" data-bolo="Naked Cake Frutas Vermelhas">
+            <option value="13" data-preco="100">Aro 13 – R$ 100,00</option>
+            <option value="15" data-preco="200">Aro 15 – R$ 200,00</option>
+            <option value="20" data-preco="300">Aro 20 – R$ 300,00</option>
+          </select>
+        </div>
+
+        <p class="bolo-preco">R$ 100,00</p>
+
+        <button class="btn btn-secondary btn-whats-bolo" onclick="enviarWhatsBolo(this)">
+          Pedir pelo WhatsApp
+        </button>
+      </article>
+
+      <!-- BOLO 2 -->
+      <article class="bolo-card">
+        <div class="bolo-img-placeholder">
+          <span>Imagem do bolo</span>
+        </div>
+
+        <h3>Bolo Chocolate Clássico</h3>
+        <p class="bolo-desc">
+          Bolo alto de chocolate com recheio cremoso e cobertura ganache.
+        </p>
+
+        <div class="bolo-opcoes">
+          <label>Tamanho (aro):</label>
+          <select class="select-aro" data-bolo="Bolo Chocolate Clássico">
+            <option value="13" data-preco="100">Aro 13 – R$ 100,00</option>
+            <option value="15" data-preco="200">Aro 15 – R$ 200,00</option>
+            <option value="20" data-preco="300">Aro 20 – R$ 300,00</option>
+          </select>
+        </div>
+
+        <p class="bolo-preco">R$ 100,00</p>
+
+        <button class="btn btn-secondary btn-whats-bolo" onclick="enviarWhatsBolo(this)">
+          Pedir pelo WhatsApp
+        </button>
+      </article>
+
+      <!-- BOLO 3 -->
+      <article class="bolo-card">
+        <div class="bolo-img-placeholder">
+          <span>Imagem do bolo</span>
+        </div>
+
+        <h3>Bolo de Casamento</h3>
+        <p class="bolo-desc">
+          Bolo decorado em andares, personalizado para o estilo do casal.
+        </p>
+
+        <div class="bolo-opcoes">
+          <label>Tamanho (aro):</label>
+          <select class="select-aro" data-bolo="Bolo de Casamento">
+            <option value="13" data-preco="100">Aro 13 – R$ 100,00</option>
+            <option value="15" data-preco="200">Aro 15 – R$ 200,00</option>
+            <option value="20" data-preco="300">Aro 20 – R$ 300,00</option>
+          </select>
+        </div>
+
+        <p class="bolo-preco">R$ 100,00</p>
+
+        <button class="btn btn-secondary btn-whats-bolo" onclick="enviarWhatsBolo(this)">
+          Pedir pelo WhatsApp
+        </button>
+      </article>
+
+      <!-- BOLO 4 -->
+      <article class="bolo-card">
+        <div class="bolo-img-placeholder">
+          <span>Imagem do bolo</span>
+        </div>
+        <h3>Bolo Red Velvet</h3>
+        <p class="bolo-desc">
+          Massa aveludada com recheio de cream cheese tradicional.
+        </p>
+
+        <div class="bolo-opcoes">
+          <label>Tamanho (aro):</label>
+          <select class="select-aro" data-bolo="Bolo Red Velvet">
+            <option value="13" data-preco="100">Aro 13 – R$ 100,00</option>
+            <option value="15" data-preco="200">Aro 15 – R$ 200,00</option>
+            <option value="20" data-preco="300">Aro 20 – R$ 300,00</option>
+          </select>
+        </div>
+
+        <p class="bolo-preco">R$ 100,00</p>
+        <button class="btn btn-secondary btn-whats-bolo" onclick="enviarWhatsBolo(this)">
+          Pedir pelo WhatsApp
+        </button>
+      </article>
+
+      <!-- BOLO 5 -->
+      <article class="bolo-card">
+        <div class="bolo-img-placeholder">
+          <span>Imagem do bolo</span>
+        </div>
+        <h3>Bolo de Morango</h3>
+        <p class="bolo-desc">
+          Massa branca com recheio de creme e morangos frescos.
+        </p>
+
+        <div class="bolo-opcoes">
+          <label>Tamanho (aro):</label>
+          <select class="select-aro" data-bolo="Bolo de Morango">
+            <option value="13" data-preco="100">Aro 13 – R$ 100,00</option>
+            <option value="15" data-preco="200">Aro 15 – R$ 200,00</option>
+            <option value="20" data-preco="300">Aro 20 – R$ 300,00</option>
+          </select>
+        </div>
+
+        <p class="bolo-preco">R$ 100,00</p>
+        <button class="btn btn-secondary btn-whats-bolo" onclick="enviarWhatsBolo(this)">
+          Pedir pelo WhatsApp
+        </button>
+      </article>
+
+      <!-- BOLO 6 -->
+      <article class="bolo-card">
+        <div class="bolo-img-placeholder">
+          <span>Imagem do bolo</span>
+        </div>
+        <h3>Bolo Ninho com Nutella</h3>
+        <p class="bolo-desc">
+          Massa leve com recheio de leite ninho e Nutella cremosa.
+        </p>
+
+        <div class="bolo-opcoes">
+          <label>Tamanho (aro):</label>
+          <select class="select-aro" data-bolo="Bolo Ninho com Nutella">
+            <option value="13" data-preco="100">Aro 13 – R$ 100,00</option>
+            <option value="15" data-preco="200">Aro 15 – R$ 200,00</option>
+            <option value="20" data-preco="300">Aro 20 – R$ 300,00</option>
+          </select>
+        </div>
+
+        <p class="bolo-preco">R$ 100,00</p>
+        <button class="btn btn-secondary btn-whats-bolo" onclick="enviarWhatsBolo(this)">
+          Pedir pelo WhatsApp
+        </button>
+      </article>
+
+      <!-- BOLO 7 -->
+      <article class="bolo-card">
+        <div class="bolo-img-placeholder">
+          <span>Imagem do bolo</span>
+        </div>
+        <h3>Bolo Brigadeiro</h3>
+        <p class="bolo-desc">
+          Massa de chocolate recheada com brigadeiro cremoso.
+        </p>
+
+        <div class="bolo-opcoes">
+          <label>Tamanho (aro):</label>
+          <select class="select-aro" data-bolo="Bolo Brigadeiro">
+            <option value="13" data-preco="100">Aro 13 – R$ 100,00</option>
+            <option value="15" data-preco="200">Aro 15 – R$ 200,00</option>
+            <option value="20" data-preco="300">Aro 20 – R$ 300,00</option>
+          </select>
+        </div>
+
+        <p class="bolo-preco">R$ 100,00</p>
+        <button class="btn btn-secondary btn-whats-bolo" onclick="enviarWhatsBolo(this)">
+          Pedir pelo WhatsApp
+        </button>
+      </article>
+
+      <!-- BOLO 8 -->
+      <article class="bolo-card">
+        <div class="bolo-img-placeholder">
+          <span>Imagem do bolo</span>
+        </div>
+        <h3>Bolo de Limão Siciliano</h3>
+        <p class="bolo-desc">
+          Massa cítrica com recheio cremoso de limão siciliano.
+        </p>
+
+        <div class="bolo-opcoes">
+          <label>Tamanho (aro):</label>
+          <select class="select-aro" data-bolo="Bolo de Limão Siciliano">
+            <option value="13" data-preco="100">Aro 13 – R$ 100,00</option>
+            <option value="15" data-preco="200">Aro 15 – R$ 200,00</option>
+            <option value="20" data-preco="300">Aro 20 – R$ 300,00</option>
+          </select>
+        </div>
+
+        <p class="bolo-preco">R$ 100,00</p>
+        <button class="btn btn-secondary btn-whats-bolo" onclick="enviarWhatsBolo(this)">
+          Pedir pelo WhatsApp
+        </button>
+      </article>
+
+      <!-- BOLO 9 -->
+      <article class="bolo-card">
+        <div class="bolo-img-placeholder">
+          <span>Imagem do bolo</span>
+        </div>
+        <h3>Bolo Prestígio</h3>
+        <p class="bolo-desc">
+          Massa de chocolate com recheio cremoso de coco.
+        </p>
+
+        <div class="bolo-opcoes">
+          <label>Tamanho (aro):</label>
+          <select class="select-aro" data-bolo="Bolo Prestígio">
+            <option value="13" data-preco="100">Aro 13 – R$ 100,00</option>
+            <option value="15" data-preco="200">Aro 15 – R$ 200,00</option>
+            <option value="20" data-preco="300">Aro 20 – R$ 300,00</option>
+          </select>
+        </div>
+
+        <p class="bolo-preco">R$ 100,00</p>
+        <button class="btn btn-secondary btn-whats-bolo" onclick="enviarWhatsBolo(this)">
+          Pedir pelo WhatsApp
+        </button>
+      </article>
+
+      <!-- BOLO 10 -->
+      <article class="bolo-card">
+        <div class="bolo-img-placeholder">
+          <span>Imagem do bolo</span>
+        </div>
+        <h3>Bolo Floresta Negra</h3>
+        <p class="bolo-desc">
+          Massa de chocolate, chantilly e cerejas frescas.
+        </p>
+
+        <div class="bolo-opcoes">
+          <label>Tamanho (aro):</label>
+          <select class="select-aro" data-bolo="Bolo Floresta Negra">
+            <option value="13" data-preco="100">Aro 13 – R$ 100,00</option>
+            <option value="15" data-preco="200">Aro 15 – R$ 200,00</option>
+            <option value="20" data-preco="300">Aro 20 – R$ 300,00</option>
+          </select>
+        </div>
+
+        <p class="bolo-preco">R$ 100,00</p>
+        <button class="btn btn-secondary btn-whats-bolo" onclick="enviarWhatsBolo(this)">
+          Pedir pelo WhatsApp
+        </button>
+      </article>
+
+      <!-- BOLO 11 -->
+      <article class="bolo-card">
+        <div class="bolo-img-placeholder">
+          <span>Imagem do bolo</span>
+        </div>
+        <h3>Bolo Dois Amores</h3>
+        <p class="bolo-desc">
+          Meio brigadeiro, meio leite ninho. Combinação perfeita!
+        </p>
+
+        <div class="bolo-opcoes">
+          <label>Tamanho (aro):</label>
+          <select class="select-aro" data-bolo="Bolo Dois Amores">
+            <option value="13" data-preco="100">Aro 13 – R$ 100,00</option>
+            <option value="15" data-preco="200">Aro 15 – R$ 200,00</option>
+            <option value="20" data-preco="300">Aro 20 – R$ 300,00</option>
+          </select>
+        </div>
+
+        <p class="bolo-preco">R$ 100,00</p>
+        <button class="btn btn-secondary btn-whats-bolo" onclick="enviarWhatsBolo(this)">
+          Pedir pelo WhatsApp
+        </button>
+      </article>
+
+      <!-- BOLO 12 -->
+      <article class="bolo-card">
+        <div class="bolo-img-placeholder">
+          <span>Imagem do bolo</span>
+        </div>
+        <h3>Bolo de Abacaxi com Coco</h3>
+        <p class="bolo-desc">
+          Massa fofa, abacaxi caramelizado e coco ralado fresco.
+        </p>
+
+        <div class="bolo-opcoes">
+          <label>Tamanho (aro):</label>
+          <select class="select-aro" data-bolo="Bolo de Abacaxi com Coco">
+            <option value="13" data-preco="100">Aro 13 – R$ 100,00</option>
+            <option value="15" data-preco="200">Aro 15 – R$ 200,00</option>
+            <option value="20" data-preco="300">Aro 20 – R$ 300,00</option>
+          </select>
+        </div>
+
+        <p class="bolo-preco">R$ 100,00</p>
+        <button class="btn btn-secondary btn-whats-bolo" onclick="enviarWhatsBolo(this)">
+          Pedir pelo WhatsApp
+        </button>
+      </article>
+
+      <!-- BOLO 13 -->
+      <article class="bolo-card">
+        <div class="bolo-img-placeholder">
+          <span>Imagem do bolo</span>
+        </div>
+        <h3>Bolo de Maracujá</h3>
+        <p class="bolo-desc">
+          Massa leve com recheio cremoso de maracujá azedinho.
+        </p>
+
+        <div class="bolo-opcoes">
+          <label>Tamanho (aro):</label>
+          <select class="select-aro" data-bolo="Bolo de Maracujá">
+            <option value="13" data-preco="100">Aro 13 – R$ 100,00</option>
+            <option value="15" data-preco="200">Aro 15 – R$ 200,00</option>
+            <option value="20" data-preco="300">Aro 20 – R$ 300,00</option>
+          </select>
+        </div>
+
+        <p class="bolo-preco">R$ 100,00</p>
+        <button class="btn btn-secondary btn-whats-bolo" onclick="enviarWhatsBolo(this)">
+          Pedir pelo WhatsApp
+        </button>
+      </article>
+
+      <!-- BOLO 14 -->
+      <article class="bolo-card">
+        <div class="bolo-img-placeholder">
+          <span>Imagem do bolo</span>
+        </div>
+        <h3>Bolo Tropical</h3>
+        <p class="bolo-desc">
+          Abacaxi, coco, creme leve e um toque de hortelã fresca.
+        </p>
+
+        <div class="bolo-opcoes">
+          <label>Tamanho (aro):</label>
+          <select class="select-aro" data-bolo="Bolo Tropical">
+            <option value="13" data-preco="100">Aro 13 – R$ 100,00</option>
+            <option value="15" data-preco="200">Aro 15 – R$ 200,00</option>
+            <option value="20" data-preco="300">Aro 20 – R$ 300,00</option>
+          </select>
+        </div>
+
+        <p class="bolo-preco">R$ 100,00</p>
+        <button class="btn btn-secondary btn-whats-bolo" onclick="enviarWhatsBolo(this)">
+          Pedir pelo WhatsApp
+        </button>
+      </article>
+
+      <!-- BOLO 15 -->
+      <article class="bolo-card">
+        <div class="bolo-img-placeholder">
+          <span>Imagem do bolo</span>
+        </div>
+        <h3>Bolo Brownie</h3>
+        <p class="bolo-desc">
+          Massa brownie com recheio de brigadeiro meio amargo.
+        </p>
+
+        <div class="bolo-opcoes">
+          <label>Tamanho (aro):</label>
+          <select class="select-aro" data-bolo="Bolo Brownie">
+            <option value="13" data-preco="100">Aro 13 – R$ 100,00</option>
+            <option value="15" data-preco="200">Aro 15 – R$ 200,00</option>
+            <option value="20" data-preco="300">Aro 20 – R$ 300,00</option>
+          </select>
+        </div>
+
+        <p class="bolo-preco">R$ 100,00</p>
+        <button class="btn btn-secondary btn-whats-bolo" onclick="enviarWhatsBolo(this)">
+          Pedir pelo WhatsApp
+        </button>
+      </article>
+
+    </div>
+
+    <!-- seta direita -->
+    <button class="carousel-btn-bolos right" onclick="scrollBolos(1)">&#10095;</button>
+  </div>
+</section>
+
+
+
+
+
+
+    <!-- CONTATO -->
+    <section id="contato" class="section">
+      <h2 class="section-title">Fale com a confeiteira</h2>
+      <p class="section-subtitle">
+        Preencha o formulário e enviaremos sua mensagem direto para o WhatsApp da DOCE MARIAE.
+      </p>
+
+      <form id="contato-form" class="contato-form">
+        <div class="form-group">
+          <label for="nome">Seu nome *</label>
+          <input type="text" id="nome" name="nome" required />
+        </div>
+
+        <div class="form-group">
+          <label for="data-evento">Data do evento *</label>
+          <input type="date" id="data-evento" name="data-evento" required />
+        </div>
+
+        <div class="form-group">
+          <label for="tipo-bolo">Opção de bolo *</label>
+          <select id="tipo-bolo" name="tipo-bolo" required>
+            <option value="">Selecione uma opção</option>
+            <option value="Naked Cake">Naked Cake</option>
+            <option value="Bolo de Chocolate">Bolo de Chocolate</option>
+            <option value="Bolo de Casamento">Bolo de Casamento</option>
+            <option value="Bolo Temático">Bolo Temático</option>
+            <option value="Outro">Outro (descrever abaixo)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="bolo-personalizado">Nome / descrição do bolo (opcional)</label>
+          <input
+            type="text"
+            id="bolo-personalizado"
+            name="bolo-personalizado"
+            placeholder="Ex: Bolo de morango com chantilly, tema princesa..."
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="local-evento">Local do evento *</label>
+          <input
+            type="text"
+            id="local-evento"
+            name="local-evento"
+            required
+            placeholder="Bairro, cidade ou salão de festas"
+          />
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">
+          Enviar mensagem no WhatsApp
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="ano-atual"></span> DOCE MARIAE - By Polly Reis. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
